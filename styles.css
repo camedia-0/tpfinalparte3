@@ -1,0 +1,33 @@
+:root {
+  --fondo-pagina: #171512;
+  --fondo-tarjeta: #23201b;
+  --borde-suave: #4a4235;
+  --texto-principal: #f2eadc;
+  --texto-secundario: #c7bba6;
+  --acento: #e09f3e;
+}
+
+body {
+  background-color: var(--fondo-pagina);
+  color: var(--texto-principal);
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+.titulo-wasteland {
+  font-family: "Stick No Bills", sans-serif;
+  letter-spacing: 2px;
+}
+
+h2, h3 {
+  font-family: "Quantico", sans-serif;
+}
+
+.seccion-web {
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+
+.seccion-web .grid {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}

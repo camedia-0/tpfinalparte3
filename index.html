@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wasteland — Proyecto Final PMIW</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quantico:wght@400;700&family=Stick+No+Bills:wght@500;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/beercss@3.7.13/dist/cdn/beer.min.css" rel="stylesheet">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/beercss@3.7.13/dist/cdn/beer.min.js"></script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark">
+
+  <header class="padding center-align">
+    <h1 class="titulo-wasteland">WASTELAND 1988 – PMIW</h1>
+    <p>Aventura Gráfica Interactiva & Videojuego en p5.js</p>
+    <nav class="wrap center-align">
+      <a href="#lore" class="button border">Lore y Temática</a>
+      <a href="#juegos" class="button border">Juegos p5.js</a>
+      <a href="#proceso" class="button border">Proceso</a>
+      <a href="#equipo" class="button border">Equipo</a>
+    </nav>
+  </header>
+
+  <main class="padding">
+
+    <section id="lore" class="seccion-web">
+      <h2>El Lore de Wasteland y Nuestra Reinterpretación</h2>
+      <div class="grid">
+        <div class="s12 m6">
+          <article class="border padding">
+            <h3>Wasteland (1988)</h3>
+            <p>
+              El clásico de los 80 plantea un mundo postapocalíptico tras una guerra nuclear, donde
+              pequeños grupos de Rangers sobreviven entre facciones, ruinas, escasez y decisiones
+              duras en el páramo.
+            </p>
+          </article>
+        </div>
+
+        <div class="s12 m6">
+          <article class="border padding">
+            <h3>Nuestra Reinterpretación</h3>
+            <p>
+              Retomamos esa atmósfera de supervivencia y tensión en el páramo, llevándola a una
+              aventura gráfica con ramas y finales y a un minijuego donde defendés a la líder
+              mientras repara la radio.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="juegos" class="seccion-web">
+      <h2>Acceso a los Trabajos</h2>
+      <div class="grid">
+        <div class="s12 m6">
+          <article class="border padding">
+            <h3>Aventura Gráfica Interactiva</h3>
+            <p>Explorá la historia y tomá decisiones para cambiar el rumbo de la historia.</p>
+            <button
+              class="button"
+              data-sketch="juegos/tpfinalparte1/index.html"
+              data-title="Aventura Gráfica — Wasteland">
+              Abrir Aventura Gráfica
+            </button>
+          </article>
+        </div>
+
+        <div class="s12 m6">
+          <article class="border padding">
+            <h3>Videojuego: Defensa de Radio</h3>
+            <p>Protegé a la líder en dos rondas moviendo el escudo en 4 direcciones.</p>
+            <button
+              class="button"
+              data-sketch="juegos/tpfinalparte2/index.html"
+              data-title="Videojuego — Defensa de Radio">
+              Jugar Videojuego
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="proceso" class="seccion-web">
+      <h2>Proceso de Producción</h2>
+
+      <div class="grid">
+        <div class="s12 m6">
+          <article class="border padding">
+            <img src="img/novela_visual_boceto.png" alt="Aventura gráfica parte 1" class="responsive">
+            <h3>Aventura Gráfica — Organización</h3>
+            <p>Empezamos por definir qué historia íbamos a contar y cómo se iba a desarrollar cada ramificación. Una vez definido eso asignamos nombres clave a cada pantalla para no confundir rama con rama. Así avanzámos tanto por el lado visual como en código con placeholders.</p>
+          </article>
+        </div>
+
+        <div class="s12 m6">
+          <article class="border padding">
+            <img src="img/novela_visual_final.jpg" alt="Aventura gráfica parte 2" class="responsive">
+            <h3>Aventura Gráfica — Visuales</h3>
+            <p>Reemplazamos las imágenes de cada pantalla, reemplazamos tipografías y elegimos la música de fondo. Acá todo se trataba más de ir ajustando lo que ya había en código a la visual final que queríamos para el juego. Cortamos textos, corregimos bugs menores y agregamos la animación del inicio.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="s12 m6">
+          <article class="border padding">
+            <img src="img/videojuego_boceto.png" alt="Videojuego parte 1" class="responsive">
+            <h3>Videojuego — Clases y Mecánicas</h3>
+            <p>Armamos las clases POO, las colisiones del escudo, las rondas y la radio. Mantuvimos la misma idea de antes de resolver todo el código lo más que podíamos sin los gráficos finales, solo con rectángulos y más rectángulos lol. Una vez todo andaba pasamos a la siguiente parte.</p>
+          </article>
+        </div>
+
+        <div class="s12 m6">
+          <article class="border padding">
+            <img src="img/videojuego_final.png" alt="Videojuego parte 2" class="responsive">
+            <h3>Videojuego — Sprites, UI y Sonido</h3>
+            <p>Sumamos los estados de la líder, fuentes, interfaz y efectos/música. Probablemente lo más entretenido de ver cómo todo cobra vida, de a ratos capaz algo se rompía pero logramos solucionarlo y entender cómo funciona la estructura de POO que es lo importante!</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipo" class="seccion-web">
+      <h2>Integrantes del Equipo</h2>
+      <ul class="list border">
+        <li>
+          <img class="round" src="img/css_pic.jpg" alt="Camila Salcedo">
+          <div class="max">
+            <h6 class="small">Camila Salcedo</h6>
+            <div>Principalmente a cargo de la programación general y sonido.</div>
+          </div>
+        </li>
+        <li>
+          <img class="round" src="img/css_pic.jpg" alt="Nahuel Villarrubia Piuca">
+          <div class="max">
+            <h6 class="small">Nahuel Villarrubia Piuca</h6>
+            <div>Principalmente a cargo de la visual y organización de archivos/código y POO.</div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="padding center-align">
+    <p>Trabajo Final Parte 3 — PMIW – 2026</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/gh/entorno3/sketch-dialog@2.0.0/sketch-dialog.js"></script>
+</body>
+</html>
