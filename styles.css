@@ -1,10 +1,24 @@
 :root {
-  --fondo-pagina: #171512;
-  --fondo-tarjeta: #23201b;
-  --borde-suave: #4a4235;
-  --texto-principal: #f2eadc;
-  --texto-secundario: #c7bba6;
-  --acento: #e09f3e;
+  --fondo-pagina: #121712;
+  --fondo-tarjeta: #1b231b;
+  --borde-suave: #3a9e35;
+  --texto-principal: #e0f2dc;
+  --texto-secundario: #acc7a6;
+  --acento: #5ee03e;
+}
+
+header {
+
+  background-color: var(--fondo-tarjeta);
+  color: var(--texto-principal);
+  border-bottom: 1px solid var(--borde-suave);
+}
+
+body.dark {
+ --primary: var(--acento);
+  --on-primary: var(--fondo-pagina);
+  --surface-container-low: var(--fondo-tarjeta);
+  --outline-variant: var(--borde-suave);   
 }
 
 body {
